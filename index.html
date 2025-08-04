@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Accesso</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="login-container">
+    <h1>Ciao Simonetto!</h1>
+    <input id="password" type="password" placeholder="Password" />
+    <button onclick="verificaPassword()">Entra</button>
+    <p id="errore" class="errore-nascosto">Password errata. Riprova.</p>
+  </div>
+
+  <script>
+    function verificaPassword() {
+      const password = document.getElementById("password").value;
+      const errore = document.getElementById("errore");
+
+      if (password === "42781985") {
+        window.location.href = "book.html";
+      } else {
+        errore.style.display = "block";
+      }
+    }
+  </script>
+</body>
+</html>
+
